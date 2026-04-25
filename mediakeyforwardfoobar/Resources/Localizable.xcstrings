@@ -1,0 +1,10 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Hide from menu bar" : {},
+    "Open at login" : {},
+    "Pause" : {},
+    "Quit" : {}
+  },
+  "version" : "1.0"
+}
