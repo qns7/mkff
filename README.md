@@ -17,7 +17,7 @@ After that, grant Accessibility permission when prompted — mkff needs it to in
 
 - macOS 14 Sonoma or later
 - [foobar2000 for Mac](https://www.foobar2000.org/mac)
-- foobar2000 must have the global hotkeys configured:
+- foobar2000 must have its hotkeys configured to:
   - `Ctrl+Shift+Opt+Cmd+F7` → Previous track
   - `Ctrl+Shift+Opt+Cmd+F8` → Play/Pause
   - `Ctrl+Shift+Opt+Cmd+F9` → Next track
